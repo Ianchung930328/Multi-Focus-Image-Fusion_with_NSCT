@@ -1,0 +1,15 @@
+{
+    "gate_feature": 3,
+    "gate_direction": -1,
+    "gate_q20": 0.10351131784767689,
+    "gate_q80": 0.49912786769730233,
+    "constant_g": 0.25,
+    "lambda": 0.25,
+    "constant_alpha": 1.0,
+    "c2_q20": 1.5915747568547235e-08,
+    "c2_span": 1.3407877622576168e-05,
+    "c4_q20": -3.9477612944614314e-07,
+    "c4_span": 8.7798436726594975e-07,
+    "gate_status": "DEV_GATE_ADVANTAGE",
+    "calibration_scope": "Dev60 only; exploratory previously seen data"
+}

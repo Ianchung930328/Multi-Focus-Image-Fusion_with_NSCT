@@ -1,0 +1,8 @@
+{
+  "mask": 7,
+  "threads": 16,
+  "selected_from": "fixed four-scene mean wall core, exact only",
+  "quality_scope": "not GT quality selection",
+  "frozen_at": "2026-12-10T07:35:31.4379270+08:00",
+  "block": 512
+}
