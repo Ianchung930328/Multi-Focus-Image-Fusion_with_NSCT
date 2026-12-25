@@ -1,0 +1,14 @@
+﻿Package: MFIF_C_G_W111_20261209
+Research implementation and fixed configuration packaged for internal ADIP team reproduction.
+
+Algorithm lineage:
+Yu Liu, Shuping Liu, Zengfu Wang, A General Framework for Image Fusion Based on Multi-scale Transform and Sparse Representation, Information Fusion 24 (2015) 147-164.
+https://github.com/yuliu316316/MST-SR-Fusion-Toolbox
+Author README: Usage of this code is free for research purposes only.
+NSCT toolbox lineage: Jianping Zhou, Arthur L. da Cunha, Minh N. Do; see NSCT_README.txt.
+These restrictions are not a general open-source redistribution license. The independent port's complete third-party licensing status remains unverified. Keep this package within the research team; do not publicly redistribute without further rights review.
+
+No author-trained dictionary, dataset images, MATLAB code, MEX, neural model or benchmark answer cache is bundled. DCT256 is deterministic mathematical construction, not learned, and not verified identical to a teammate version.
+
+OpenCV 5.1: Apache License 2.0, see OpenCV_LICENSE.txt and upstream notices.
+Microsoft Visual C++ 2026 x64 CRT DLLs copied from installed official Visual Studio redistributable directory. They remain Microsoft software, subject to Microsoft's Visual Studio redistribution terms; not relicensed as project-owned files. Windows system DLLs are not bundled. For official redistribution license, consult the installed Visual Studio license / Microsoft Visual C++ Redistributable terms. Internal package is not an assertion of unrestricted redistribution rights.
